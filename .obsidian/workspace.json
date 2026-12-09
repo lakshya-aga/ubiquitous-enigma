@@ -11,10 +11,14 @@
             "id": "93e7ae4da015cadc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Galilean Invariance.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Galilean Invariance"
             }
           }
         ]
@@ -183,6 +187,8 @@
   },
   "active": "93e7ae4da015cadc",
   "lastOpenFiles": [
+    "Physics Informed Machine Learning.md",
+    "Galilean Invariance.md",
     "file:/Users/lakshya_work/Library/Containers/net.whatsapp.WhatsApp/Data/tmp/documents/21BD91E1-A41A-4FB9-9521-7A75B55CEE5B/protocol.md",
     "Online softmax.md",
     "FlashAttention - Fast and Memory Efficient Exact Attention with IO Awareness.md",
@@ -210,8 +216,6 @@
     "Topics/CPP.md",
     "CPP Concepts and Generic Programming.md",
     "CPP questions for performance.md",
-    "CPP TEST.md",
-    "Modular Inverse.md",
     "MolecularNotes-master/_attachments/Screenshot 2026-06-30 at 5.55.16 AM.png",
     "MolecularNotes-master/_attachments/Screenshot 2026-06-30 at 5.54.45 AM.png",
     "_templates",
