@@ -19,18 +19,6 @@ $$
 
 
 
-If we choose a function Z of the position and momentum variables here its time dependence can be computed by the chain rule as
-
-![](https://ocw.mit.edu/ans7870/18/18.013a/textbook/HTML/chapter16/equations/sections_eqn18.gif)
-
-Substituting Hamilton's equations here we get
-
-![](https://ocw.mit.edu/ans7870/18/18.013a/textbook/HTML/chapter16/equations/sections_eqn19.gif)
-
-The somewhat ugly last two terms here are called **"the Poisson Bracket"** of Z and H, and written as {Z, H}, so that we have
-
-![](https://ocw.mit.edu/ans7870/18/18.013a/textbook/HTML/chapter16/equations/sections_eqn20.gif)
-
 ---
 
 Topics: [[Physics]]
