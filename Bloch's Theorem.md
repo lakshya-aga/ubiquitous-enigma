@@ -11,10 +11,15 @@ $$
 V(x+a) = V(x)
 $$
 where $a$ is periodicity
+Combining these 2, we have the Bloch Function:
 
+$$
+\psi(r) = e^{ikr}u(r)
+$$
+where r is position, $\psi$ is wave function and u is the periodic function with the same periodicity as the crystal
 
 ---
 
-Topics:
-Reference:
+Topics: [[Physics]]
+Reference: https://en.wikipedia.org/wiki/Bloch%27s_theorem
 Type: #atom
