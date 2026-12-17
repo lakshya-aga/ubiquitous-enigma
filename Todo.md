@@ -1,0 +1,3 @@
+- OpenClaw setup
+	- WorldQuant research consultant
+	- Feedback loop to refine
